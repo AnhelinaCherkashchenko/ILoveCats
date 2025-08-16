@@ -1,0 +1,494 @@
+body {
+    background-color:rgb(244, 233, 248);
+    font-family: 'Comic Neue';
+    font-weight: 400;
+    font-style: normal;
+    color: rgb(49, 28, 7);
+}
+html, body {
+    overflow-x: hidden;
+}
+.logo {
+    position: absolute;
+    top: 14px;
+    left: 1%;
+    height: 50px;
+    width: auto;
+}
+nav ul {
+    margin-left: 50%;
+}
+nav {
+    display: flex;
+    height: 78px;
+    align-items: center;
+}
+li {
+    display: inline;
+    margin: 0 60px 0 0;
+}
+.logo_menu {
+    position: relative;
+    align-items: center;
+    height: 78px; 
+    margin-bottom: 80px;
+}
+nav ul li a {
+    text-decoration: none;
+    font-size: 12px;
+}
+.button_start_small {
+    position: absolute;
+    right: 2.8%;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 36px;
+    width: 120px;
+    border-radius: 10px;
+    background-color: rgb(144, 46, 202);
+    color: rgb(244, 233, 248);  
+    font-size: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer; 
+    user-select: none; 
+    transition: background-color 0.2s;
+}
+.button_start_small:hover {
+    background-color: rgb(162, 0, 255);
+}
+.love_cats_forever{
+    display: flex;
+    align-items: center;
+    gap: 6%; 
+    margin-bottom: 80px;
+    height: 350px;
+}
+.yellow_cat_drawing {
+    width: 100%;
+    max-width: 295px;
+    min-width: 200px;
+}
+.yellow_cat_drawing_in {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 27%;
+    margin-left: 20%;
+    height: 350px;
+}
+.love_cats_forever_right{
+    width: 27%;
+}
+h1 {
+    font-weight: 600;
+    font-size: 23px;
+    margin-bottom: 18px;
+}
+.love_cats_forever_description {
+    color: rgba(49, 28, 7, 50%);
+    margin-bottom: 18px;
+}
+.button_big {
+    position: static;
+    right: auto;
+    top: auto;
+    transform: none;
+    height: 42px;
+    width: 200px;
+    font-size: 16px;
+}
+.double_blocks {
+    display: flex;
+    align-items: center;
+    gap: 15%;
+    margin-left: 15%;
+    margin-right: 15%;
+    height: 310px;
+}
+.top_block {
+    align-self: flex-start;
+}
+.bottom_block {
+    align-self: flex-end;
+}
+.about_cats_block {
+    width: 400px;
+    height: 190px;
+    border: 1px solid rgba(49, 28, 7, 30%);
+    background-image:
+        radial-gradient(circle at 5% 0%, rgba(210, 82, 139, 10%) 80px, transparent 81px),
+        radial-gradient(ellipse 70px 110px at 103% 20%, rgba(187, 159, 206, 20%) 100%, rgba(187, 159, 206, 20%) 100%, transparent 101%);
+    background-repeat: no-repeat;
+    border-radius: 5px;
+    padding: 20px 15px 15px 15px;
+    transition: background-color 0.2s;
+    transition: background-image 0.2s;
+}
+.about_cats_block:hover {
+    background-color: #8964ad;
+    color: rgb(244, 233, 248);
+    background-image:
+        radial-gradient(circle at 5% 0%, rgba(208, 104, 151, 0.8) 80px, transparent 81px),
+        radial-gradient(ellipse 70px 110px at 103% 20%, #ad86c799 100%, rgba(173, 134, 199, 0.6) 100%, transparent 101%);
+}
+.about_cats_block:hover .about_cats_text {
+    color: rgba(244, 233, 248, 50%);
+}
+.circle_icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    background-color:rgb(244, 233, 248);
+    margin: 0 0 15px 15px;
+    border-radius: 50%;
+}
+.mini_icon {
+    height: 40px;
+    width: auto;
+}
+.about_cats_title {
+    font-weight: 600;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+.about_cats_text {
+    color: rgba(49, 28, 7, 50%);
+}
+.about_cats {
+    margin-bottom: 80px;
+}
+.promotion{
+    width: 100%;
+    height: 200px;
+    background-image: url(../img/slepingCats.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center 7%;
+    padding-top: 100px;
+    margin-bottom: 80px;
+}
+h2 {
+    color: rgb(244, 233, 248);
+    font-weight: 600;
+    font-size: 23px;
+    text-align: center;
+    margin-bottom: 24px;
+}
+.promotion_description {
+    color: rgba(244, 233, 248, 0.5);
+    text-align: center;
+    margin-bottom: 24px;
+}
+.second_button_in {
+    display: flex;
+    justify-content: center;
+}
+h3 {
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 200px;
+}
+.about_stepan {
+    font-weight: 500;
+    font-size: 23px;
+    text-align: center;
+    padding: 0 30% 0 30%;
+    margin-bottom: 40px;
+}
+.name_city {
+    font-weight: 300;
+    font-size: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+.popular_cats {
+    height: 400px;
+    width: auto;
+    margin-bottom: 80px;
+}
+.slide_circles {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+.little_circle {
+    background-color: grey;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    transition: background-color 0.2s;
+    transition: transform 0.2s ease;
+}
+.little_circle:hover {
+    background-color: rgb(144, 46, 202);
+    transform: scale(2.1)
+}
+.cat_avatar {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 1740px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 15px solid rgb(235, 223, 240);
+    background-image: url(../img/stepan.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.two_color_cat {
+    left: 28%;
+    top: 1710px;
+    width: 80px;
+    height: 80px;
+    border: none;
+    background-image: url(../img/twoColorCat.jpg);
+}
+.mad_cat{
+    left: 22%;
+    top: 1890px;
+    width: 55px;
+    height: 55px;
+    border: none;
+    background-image: url(../img/madCat.jpg);
+}
+.shark_cat {
+    left: 10%;
+    top: 1680px;
+    width: 35px;
+    height: 35px;
+    border: none;
+    background-image: url(../img/sharkCat.jpg);
+}
+.sad_cat {
+    right: 20%;
+    left: auto;
+    top: 1850px;
+    width: 65px;
+    height: 65px;
+    border: none;
+    background-image: url(../img/sadCat.jpg);
+}
+.japen_cat {
+    left: 1%;
+    top: 1940px;
+    width: 75px;
+    height: 75px;
+    border: none;
+    background-image: url(../img/japenCat.jpg);
+}
+.cute_cat {
+    right: -3%;
+    left: auto;
+    top: 1710px;
+    width: 75px;
+    height: 75px;
+    border: none;
+    background-image: url(../img/cuteCat.jpg);
+}
+.ukrainian_cat {
+    right: 17%;
+    left: auto;
+    top: 1690px;
+    width: 40px;
+    height: 40px;
+    border: none;
+    background-image: url(../img/ukraineanCat.jpg);
+}
+.melon_cat {
+    right: -4%;
+    left: auto;
+    top: 1910px;
+    width: 60px;
+    height: 60px;
+    border: none;
+    background-image: url(../img/melonCat.jpg);
+}
+h4 {
+    font-weight: 600;
+    font-size: 18px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.plan_pricing_description {
+    text-align: center;
+    margin-bottom: 40px;
+    color: rgba(49, 28, 7, 50%);
+}
+.plan_pricing_boxes {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.plan_box {
+    position: relative;
+    height: 300px;
+    width: 200px;
+    padding: 20px;
+    border: 1px solid rgba(49, 28, 7, 30%);
+    border-radius: 3px;
+    cursor: pointer; 
+    user-select: none; 
+    transition: transform 0.3s ease;
+    transition: box-shadow 0.3s ease;
+}
+.plan_box:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(49, 28, 7, 15%);
+}
+.plan_name {
+    font-weight: 600;
+    font-size: 20px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+.plan_description {
+    color: rgba(49, 28, 7, 50%);
+    text-align: center;
+}
+.plan_line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 40px;
+    height: 1px;
+    width: 240px;
+    background-color: rgba(49, 28, 7, 30%);
+    margin-bottom: 20px;
+}
+.starts_at {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 170px;
+    text-align: center;
+    font-size: 12px;
+    font-weight: 300;
+    color: rgba(49, 28, 7, 50%);
+}
+.price {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 130px;
+    text-align: center;
+    font-size: 30px;
+    color: rgb(144, 46, 202);
+    transition: color 0.3s;
+    transition: -webkit-text-stroke 0.3s;
+}
+.select_plan {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 20px;
+    text-align: center;
+    font-weight: 600;
+    transition: color 0.3s;
+    transition: -webkit-text-stroke 0.3s;
+}
+.plan_box:hover .select_plan {
+    color: rgb(220, 197, 96);
+    -webkit-text-stroke: 0.3px rgba(49, 28, 7, 0.3);
+}
+.plan_pricing {
+    height: 450px;
+    width: auto;
+    margin-bottom: 80px;
+}
+.top_line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    top: 0;
+    width: 240;
+    height: 5px;
+    transition: background-color 0.3s;
+}
+.plan_box:hover .top_line {
+    background-color: rgb(220, 197, 96);
+}
+.plan_box:hover .price {
+    color: rgb(220, 197, 96);
+    -webkit-text-stroke: 0.3px rgba(49, 28, 7, 0.3);
+}
+.questions {
+    position: relative;
+    padding-bottom: 150px;
+}
+.wave {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    transform: translateY(1px);
+}
+.questions_box {
+    position: relative;
+    z-index: 1;
+    width: 30%;
+    max-width: 800px;
+    background-color:rgb(244, 233, 248);
+    border: 1px solid rgba(49, 28, 7, 15%);
+    border-width: 1px;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 5px 15px rgba(49, 28, 7, 15%);
+    text-align: center;
+    margin: 0 auto;
+}
+.questions_buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.questions_title {
+    margin-bottom: 5px;
+}
+.questions_description {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 12px;
+    color: rgba(49, 28, 7, 50%);
+}
+.chat_button {
+    background-color: rgb(244, 233, 248);
+    color: rgba(49, 28, 7, 100%);
+    border: 1px solid rgba(49, 28, 7, 80%);
+    transition: background-color 0.2s;
+}
+.chat_button:hover {
+    background-color: rgba(220, 197, 96, 40%);
+}
+.button_width {
+    width: 160px;
+}
+footer {
+    background-color: #dfcdeb;
+    padding-left: 1%;
+    padding-bottom: 14px;
+    display: flex;
+    align-items: center;
+}
+.footer_logo {
+    position: static;
+    margin-right: 75%;
+}
+.made_by {
+    font-size: 12px;
+    color: rgba(49, 28, 7, 50%);
+}
+footer p {
+    position: relative;
+    top: 14px;
+}
+
