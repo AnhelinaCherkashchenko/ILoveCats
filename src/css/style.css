@@ -380,7 +380,7 @@ h4 {
     bottom: 130px;
     text-align: center;
     font-size: 30px;
-    color: rgb(144, 46, 202);
+    color: #902eca;
     transition: color 0.3s;
     transition: -webkit-text-stroke 0.3s;
 }
@@ -461,13 +461,13 @@ h4 {
     color: rgba(49, 28, 7, 50%);
 }
 .chat_button {
-    background-color: rgb(244, 233, 248);
+    background-color: #f4e9f8;
     color: rgba(49, 28, 7, 100%);
     border: 1px solid rgba(49, 28, 7, 80%);
     transition: background-color 0.2s;
 }
 .chat_button:hover {
-    background-color: rgba(220, 197, 96, 40%);
+    background-color: #dcc56066;
 }
 .button_width {
     width: 160px;
